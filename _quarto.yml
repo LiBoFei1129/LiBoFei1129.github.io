@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "My_website"
+  navbar:
+    background: "#5A67D8"
+    left:
+      - href: index.qmd
+        text: 首页
+      - href: about.qmd
+        text: 关于我
+      - text: 学习笔记
+        menu:
+          - text: 环境微生物
+          - text: 土壤污染修复
+      - text: 风采展示
+        menu:
+          - text: 项目成果
+          - text: 生活记录
+    right:
+      - icon: search
+      - icon: moon # 自动切换明暗模式
+
+ # 浅紫色主题配
+      
+format:
+  html:
+    theme:
+      light: theme-light.scss
+      dark: theme-dark.scss
+    toc: true
+    toc-depth: 2
+    page-navigation: true

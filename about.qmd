@@ -1,0 +1,14 @@
+---
+title: "about me"
+---
+## 教育经历
+-华中农业大学土壤学专业（2025-2028）
+##技能与工具
+-R语言/Python数据分析
+-quarto
+-Git
+##联系方式
+-邮箱： 3014438348@qq.com
+-GitHub： https：//github.com/your_username
+
+About this site

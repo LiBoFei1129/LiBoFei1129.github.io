@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "欢迎来到我的个人网站",
+    "section": "",
+    "text": "你的名字"
+  },
+  {
+    "objectID": "index.html#李愽菲-华中农业大学资源与环境学院",
+    "href": "index.html#李愽菲-华中农业大学资源与环境学院",
+    "title": "欢迎来到我的个人网站",
+    "section": "",
+    "text": "你的名字"
+  },
+  {
+    "objectID": "index.html#关于我",
+    "href": "index.html#关于我",
+    "title": "欢迎来到我的个人网站",
+    "section": "🌿 关于我",
+    "text": "🌿 关于我\n\n\n🎓 学术信息\n\n姓名：李愽菲\n学号：2025303110067\n学校：华中农业大学\n学院：资源与环境学院\n\n\n\n🌱 研究兴趣\n\n环境微生物技术\n生态修复技术\n土壤化学\n\n\n\n💡 个人技能\n\nR / Python 数据分析\nGIS 地理信息系统\n环境数据可视化\n科学文献阅读与写作"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "about me",
+    "section": "",
+    "text": "-华中农业大学土壤学专业（2025-2028） ##技能与工具 -R语言/Python数据分析 -quarto -Git ##联系方式 -邮箱： 3014438348@qq.com -GitHub： https：//github.com/your_username\nAbout this site"
+  },
+  {
+    "objectID": "about.html#教育经历",
+    "href": "about.html#教育经历",
+    "title": "about me",
+    "section": "",
+    "text": "-华中农业大学土壤学专业（2025-2028） ##技能与工具 -R语言/Python数据分析 -quarto -Git ##联系方式 -邮箱： 3014438348@qq.com -GitHub： https：//github.com/your_username\nAbout this site"
+  }
+]

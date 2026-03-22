@@ -1,0 +1,8 @@
+/*-- scss:defaults --*/
+$primary: #6B46C1;       /* 深紫主色（按钮、链接、强调元素） */
+$secondary: #9F7AEA;     /* 淡紫辅助色（次要按钮、次要文本） */
+$background: #1D1D2D;    /* 深色背景（页面底色） */
+$foreground: #E9D8FD;    /* 浅紫文字（正文文字，保证可读性） */
+$tertiary: #805AD5;      /* 亮紫强调色（分割线、边框、高亮） */
+
+/*-- scss:rules --*/
